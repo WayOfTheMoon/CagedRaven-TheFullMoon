@@ -1,4 +1,4 @@
-Way of the moon/Luna
+Way of the moon / Luna
 
 Download my videogame prototype "Flight of the caged bird" here:
 
